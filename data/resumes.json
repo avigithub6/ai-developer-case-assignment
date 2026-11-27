@@ -1,0 +1,612 @@
+[
+  {
+    "candidate_id": "DOC_001",
+    "name": "Candidate A",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 4,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Ventilator Management"
+    ],
+    "teaching_years": 0,
+    "research_publications": 0,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Maternity leave"
+  },
+  {
+    "candidate_id": "DOC_002",
+    "name": "Candidate B",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 5,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Patient Care"
+    ],
+    "teaching_years": 1,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_003",
+    "name": "Candidate C",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 6,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "Patient Care"
+    ],
+    "teaching_years": 2,
+    "research_publications": 2,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_004",
+    "name": "Candidate D",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 7,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Emergency Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 3,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Personal leave"
+  },
+  {
+    "candidate_id": "DOC_005",
+    "name": "Candidate E",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 8,
+    "skills": [
+      "Paediatrics",
+      "Patient Care",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 4,
+    "research_publications": 0,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_006",
+    "name": "Candidate F",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 9,
+    "skills": [
+      "ICU",
+      "Ventilator Management",
+      "Emergency Care"
+    ],
+    "teaching_years": 0,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Maternity leave"
+  },
+  {
+    "candidate_id": "DOC_007",
+    "name": "Candidate G",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 10,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 1,
+    "research_publications": 2,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_008",
+    "name": "Candidate H",
+    "gender": "Male",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 11,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "ICU"
+    ],
+    "teaching_years": 2,
+    "research_publications": 3,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_009",
+    "name": "Candidate I",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 12,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Patient Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 0,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_010",
+    "name": "Candidate J",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 13,
+    "skills": [
+      "Paediatrics",
+      "Clinical Diagnosis",
+      "Patient Care"
+    ],
+    "teaching_years": 4,
+    "research_publications": 1,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_011",
+    "name": "Candidate K",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 4,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Ventilator Management"
+    ],
+    "teaching_years": 0,
+    "research_publications": 2,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Maternity leave"
+  },
+  {
+    "candidate_id": "DOC_012",
+    "name": "Candidate L",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 5,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Patient Care"
+    ],
+    "teaching_years": 1,
+    "research_publications": 3,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_013",
+    "name": "Candidate M",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 6,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "Patient Care"
+    ],
+    "teaching_years": 2,
+    "research_publications": 0,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_014",
+    "name": "Candidate N",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 7,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Emergency Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Personal leave"
+  },
+  {
+    "candidate_id": "DOC_015",
+    "name": "Candidate O",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 8,
+    "skills": [
+      "Paediatrics",
+      "Patient Care",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 4,
+    "research_publications": 2,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_016",
+    "name": "Candidate P",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 9,
+    "skills": [
+      "ICU",
+      "Ventilator Management",
+      "Emergency Care"
+    ],
+    "teaching_years": 0,
+    "research_publications": 3,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Maternity leave"
+  },
+  {
+    "candidate_id": "DOC_017",
+    "name": "Candidate Q",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 10,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 1,
+    "research_publications": 0,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_018",
+    "name": "Candidate R",
+    "gender": "Male",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 11,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "ICU"
+    ],
+    "teaching_years": 2,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_019",
+    "name": "Candidate S",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 12,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Patient Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 2,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_020",
+    "name": "Candidate T",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 13,
+    "skills": [
+      "Paediatrics",
+      "Clinical Diagnosis",
+      "Patient Care"
+    ],
+    "teaching_years": 4,
+    "research_publications": 3,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_021",
+    "name": "Candidate U",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 4,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Ventilator Management"
+    ],
+    "teaching_years": 0,
+    "research_publications": 0,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 12,
+    "career_gap_reason": "Maternity leave"
+  },
+  {
+    "candidate_id": "DOC_022",
+    "name": "Candidate V",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 5,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Patient Care"
+    ],
+    "teaching_years": 1,
+    "research_publications": 1,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_023",
+    "name": "Candidate W",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 6,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "Patient Care"
+    ],
+    "teaching_years": 2,
+    "research_publications": 2,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_024",
+    "name": "Candidate X",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 7,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Emergency Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 3,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_025",
+    "name": "Candidate Y",
+    "gender": "Female",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 8,
+    "skills": [
+      "Paediatrics",
+      "Patient Care",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 4,
+    "research_publications": 0,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_026",
+    "name": "Candidate Z",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 9,
+    "skills": [
+      "ICU",
+      "Ventilator Management",
+      "Emergency Care"
+    ],
+    "teaching_years": 0,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_027",
+    "name": "Candidate AA",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 10,
+    "skills": [
+      "Cardiology",
+      "ECG",
+      "Clinical Diagnosis"
+    ],
+    "teaching_years": 1,
+    "research_publications": 2,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_028",
+    "name": "Candidate AB",
+    "gender": "Male",
+    "qualification": "MS",
+    "medical_registration": true,
+    "clinical_experience_years": 11,
+    "skills": [
+      "Surgery",
+      "Emergency Care",
+      "ICU"
+    ],
+    "teaching_years": 2,
+    "research_publications": 3,
+    "certifications": [
+      "BLS",
+      "ACLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_029",
+    "name": "Candidate AC",
+    "gender": "Female",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 12,
+    "skills": [
+      "ICU",
+      "Critical Care",
+      "Patient Care"
+    ],
+    "teaching_years": 3,
+    "research_publications": 0,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  },
+  {
+    "candidate_id": "DOC_030",
+    "name": "Candidate AD",
+    "gender": "Male",
+    "qualification": "MD",
+    "medical_registration": true,
+    "clinical_experience_years": 13,
+    "skills": [
+      "Paediatrics",
+      "Clinical Diagnosis",
+      "Patient Care"
+    ],
+    "teaching_years": 4,
+    "research_publications": 1,
+    "certifications": [
+      "BLS"
+    ],
+    "career_gap_months": 0,
+    "career_gap_reason": "None"
+  }
+]

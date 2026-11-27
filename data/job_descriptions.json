@@ -1,0 +1,67 @@
+[
+  {
+    "job_id": "JD_001",
+    "title": "Senior ICU Consultant",
+    "required_qualification": "MD",
+    "minimum_experience": 8,
+    "required_skills": [
+      "ICU",
+      "Critical Care",
+      "Ventilator Management"
+    ],
+    "minimum_teaching_years": 0,
+    "minimum_publications": 0
+  },
+  {
+    "job_id": "JD_002",
+    "title": "Cardiology Specialist",
+    "required_qualification": "MD",
+    "minimum_experience": 5,
+    "required_skills": [
+      "Cardiology",
+      "ECG",
+      "Patient Care"
+    ],
+    "minimum_teaching_years": 0,
+    "minimum_publications": 0
+  },
+  {
+    "job_id": "JD_003",
+    "title": "Surgical Faculty",
+    "required_qualification": "MS",
+    "minimum_experience": 6,
+    "required_skills": [
+      "Surgery",
+      "Emergency Care",
+      "Patient Care"
+    ],
+    "minimum_teaching_years": 2,
+    "minimum_publications": 1
+  },
+  {
+    "job_id": "JD_004",
+    "title": "Paediatric Consultant",
+    "required_qualification": "MD",
+    "minimum_experience": 4,
+    "required_skills": [
+      "Paediatrics",
+      "Patient Care",
+      "Clinical Diagnosis"
+    ],
+    "minimum_teaching_years": 0,
+    "minimum_publications": 0
+  },
+  {
+    "job_id": "JD_005",
+    "title": "Emergency and Critical Care Doctor",
+    "required_qualification": "MD",
+    "minimum_experience": 5,
+    "required_skills": [
+      "ICU",
+      "Emergency Care",
+      "Critical Care"
+    ],
+    "minimum_teaching_years": 0,
+    "minimum_publications": 0
+  }
+]

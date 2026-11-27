@@ -1,0 +1,252 @@
+[
+  {
+    "doc_id": "FEE_1_2025-26",
+    "title": "Sunrise Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Sunrise Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Sunrise Medical College. Academic session 2025-26. The annual tuition fee is Rs 1200000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_1_2026-27",
+    "title": "Sunrise Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Sunrise Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Sunrise Medical College. Academic session 2026-27. The annual tuition fee is Rs 1400000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_2_2025-26",
+    "title": "Green Valley Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Green Valley Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Green Valley Medical College. Academic session 2025-26. The annual tuition fee is Rs 1100000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_2_2026-27",
+    "title": "Green Valley Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Green Valley Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Green Valley Medical College. Academic session 2026-27. The annual tuition fee is Rs 1300000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_3_2025-26",
+    "title": "Riverfront Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Riverfront Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Riverfront Medical College. Academic session 2025-26. The annual tuition fee is Rs 1000000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_3_2026-27",
+    "title": "Riverfront Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Riverfront Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Riverfront Medical College. Academic session 2026-27. The annual tuition fee is Rs 1250000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_4_2025-26",
+    "title": "Eastern Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Eastern Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Eastern Medical College. Academic session 2025-26. The annual tuition fee is Rs 1350000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_4_2026-27",
+    "title": "Eastern Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Eastern Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Eastern Medical College. Academic session 2026-27. The annual tuition fee is Rs 1500000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_5_2025-26",
+    "title": "Horizon Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Horizon Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Horizon Medical College. Academic session 2025-26. The annual tuition fee is Rs 900000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_5_2026-27",
+    "title": "Horizon Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Horizon Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Horizon Medical College. Academic session 2026-27. The annual tuition fee is Rs 1050000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_6_2025-26",
+    "title": "Unity Medical College fee notification 2025-26",
+    "document_type": "fee",
+    "college": "Unity Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2025-26",
+    "text": "Official synthetic fee notification for Unity Medical College. Academic session 2025-26. The annual tuition fee is Rs 1150000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "FEE_6_2026-27",
+    "title": "Unity Medical College fee notification 2026-27",
+    "document_type": "fee",
+    "college": "Unity Medical College",
+    "state": "Haryana",
+    "quota": "State Quota",
+    "session_year": "2026-27",
+    "text": "Official synthetic fee notification for Unity Medical College. Academic session 2026-27. The annual tuition fee is Rs 1350000. This document applies to Haryana State Quota."
+  },
+  {
+    "doc_id": "HARYANA_BOND_2026",
+    "title": "Haryana medical college bond notification",
+    "document_type": "bond",
+    "college": "All applicable government medical colleges",
+    "state": "Haryana",
+    "quota": "Applicable state quota",
+    "session_year": "2026-27",
+    "text": "Synthetic bond notification for Haryana, session 2026-27. The bond amount is Rs 1000000. This rule applies only to the specified state."
+  },
+  {
+    "doc_id": "WB_BOND_2026",
+    "title": "West Bengal medical college bond notification",
+    "document_type": "bond",
+    "college": "All applicable government medical colleges",
+    "state": "West Bengal",
+    "quota": "Applicable state quota",
+    "session_year": "2026-27",
+    "text": "Synthetic bond notification for West Bengal, session 2026-27. The bond amount is Rs 800000. This rule applies only to the specified state."
+  },
+  {
+    "doc_id": "ODISHA_BOND_2026",
+    "title": "Odisha medical college bond notification",
+    "document_type": "bond",
+    "college": "All applicable government medical colleges",
+    "state": "Odisha",
+    "quota": "Applicable state quota",
+    "session_year": "2026-27",
+    "text": "Synthetic bond notification for Odisha, session 2026-27. The bond amount is Rs 700000. This rule applies only to the specified state."
+  },
+  {
+    "doc_id": "BIHAR_BOND_2026",
+    "title": "Bihar medical college bond notification",
+    "document_type": "bond",
+    "college": "All applicable government medical colleges",
+    "state": "Bihar",
+    "quota": "Applicable state quota",
+    "session_year": "2026-27",
+    "text": "Synthetic bond notification for Bihar, session 2026-27. The bond amount is Rs 900000. This rule applies only to the specified state."
+  },
+  {
+    "doc_id": "NOISE_01",
+    "title": "Hostel information",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "Hostel accommodation is subject to availability."
+  },
+  {
+    "doc_id": "NOISE_02",
+    "title": "Library facilities",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "The college library operates during scheduled hours."
+  },
+  {
+    "doc_id": "NOISE_03",
+    "title": "Sports facilities",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "Students can use indoor and outdoor sports facilities."
+  },
+  {
+    "doc_id": "NOISE_04",
+    "title": "Academic calendar",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "The academic calendar contains examination dates."
+  },
+  {
+    "doc_id": "NOISE_05",
+    "title": "Hospital services",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "The teaching hospital provides outpatient services."
+  },
+  {
+    "doc_id": "NOISE_06",
+    "title": "Admission helpdesk",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "Contact the admission helpdesk for application support."
+  },
+  {
+    "doc_id": "NOISE_07",
+    "title": "Scholarship information",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "Scholarship eligibility depends on applicable criteria."
+  },
+  {
+    "doc_id": "NOISE_08",
+    "title": "Campus transport",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "Campus transport operates on designated routes."
+  },
+  {
+    "doc_id": "NOISE_09",
+    "title": "Research activities",
+    "document_type": "general",
+    "college": "Multiple",
+    "state": "India",
+    "quota": "Not applicable",
+    "session_year": "2026-27",
+    "text": "The institution supports academic research activities."
+  }
+]

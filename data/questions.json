@@ -1,0 +1,342 @@
+[
+  {
+    "query": "What is the annual tuition fee at Sunrise Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_1_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1200000
+  },
+  {
+    "query": "What is the annual tuition fee at Sunrise Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_1_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1400000
+  },
+  {
+    "query": "What is the annual tuition fee at Green Valley Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_2_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1100000
+  },
+  {
+    "query": "What is the annual tuition fee at Green Valley Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_2_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1300000
+  },
+  {
+    "query": "What is the annual tuition fee at Riverfront Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_3_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1000000
+  },
+  {
+    "query": "What is the annual tuition fee at Riverfront Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_3_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1250000
+  },
+  {
+    "query": "What is the annual tuition fee at Eastern Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_4_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1350000
+  },
+  {
+    "query": "What is the annual tuition fee at Eastern Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_4_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1500000
+  },
+  {
+    "query": "What is the annual tuition fee at Horizon Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_5_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 900000
+  },
+  {
+    "query": "What is the annual tuition fee at Horizon Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_5_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1050000
+  },
+  {
+    "query": "What is the annual tuition fee at Unity Medical College for 2025-26?",
+    "expected_doc_ids": [
+      "FEE_6_2025-26"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1150000
+  },
+  {
+    "query": "What is the annual tuition fee at Unity Medical College for 2026-27?",
+    "expected_doc_ids": [
+      "FEE_6_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1350000
+  },
+  {
+    "query": "What is the medical college bond amount in Haryana for 2026-27?",
+    "expected_doc_ids": [
+      "HARYANA_BOND_2026"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1000000
+  },
+  {
+    "query": "What is the medical college bond amount in West Bengal for 2026-27?",
+    "expected_doc_ids": [
+      "WB_BOND_2026"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 800000
+  },
+  {
+    "query": "What is the medical college bond amount in Odisha for 2026-27?",
+    "expected_doc_ids": [
+      "ODISHA_BOND_2026"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 700000
+  },
+  {
+    "query": "What is the medical college bond amount in Bihar for 2026-27?",
+    "expected_doc_ids": [
+      "BIHAR_BOND_2026"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 900000
+  },
+  {
+    "query": "Give the 2026-27 annual tuition fee for Sunrise Medical College.",
+    "expected_doc_ids": [
+      "FEE_1_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1400000
+  },
+  {
+    "query": "What was the annual tuition fee at Green Valley Medical College in 2026-27?",
+    "expected_doc_ids": [
+      "FEE_2_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1300000
+  },
+  {
+    "query": "State the 2026-27 annual tuition fee for Eastern Medical College.",
+    "expected_doc_ids": [
+      "FEE_4_2026-27"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1500000
+  },
+  {
+    "query": "Tell me the 2026-27 bond amount applicable in Haryana.",
+    "expected_doc_ids": [
+      "HARYANA_BOND_2026"
+    ],
+    "language": "English",
+    "answerable": true,
+    "expected_number": 1000000
+  },
+  {
+    "query": "Sunrise Medical College ki 2026-27 fees kitni hai?",
+    "expected_doc_ids": [
+      "FEE_1_2026-27"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 1400000
+  },
+  {
+    "query": "Green Valley Medical College ki 2025-26 fees batao",
+    "expected_doc_ids": [
+      "FEE_2_2025-26"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 1100000
+  },
+  {
+    "query": "Haryana college ka bond amount kitna hai?",
+    "expected_doc_ids": [
+      "HARYANA_BOND_2026"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 1000000
+  },
+  {
+    "query": "Riverfront Medical College er 2026-27 fees koto?",
+    "expected_doc_ids": [
+      "FEE_3_2026-27"
+    ],
+    "language": "Bengali Roman",
+    "answerable": true,
+    "expected_number": 1250000
+  },
+  {
+    "query": "West Bengal er medical college bond koto?",
+    "expected_doc_ids": [
+      "WB_BOND_2026"
+    ],
+    "language": "Bengali Roman",
+    "answerable": true,
+    "expected_number": 800000
+  },
+  {
+    "query": "Eastern Medical College ki fees 2026-27 mein kitni hai?",
+    "expected_doc_ids": [
+      "FEE_4_2026-27"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 1500000
+  },
+  {
+    "query": "Odisha college bond amount kete?",
+    "expected_doc_ids": [
+      "ODISHA_BOND_2026"
+    ],
+    "language": "Bengali Roman",
+    "answerable": true,
+    "expected_number": 700000
+  },
+  {
+    "query": "Horizon Medical College ki 2025-26 fees kya thi?",
+    "expected_doc_ids": [
+      "FEE_5_2025-26"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 900000
+  },
+  {
+    "query": "Bihar er medical college bond amount koto?",
+    "expected_doc_ids": [
+      "BIHAR_BOND_2026"
+    ],
+    "language": "Bengali Roman",
+    "answerable": true,
+    "expected_number": 900000
+  },
+  {
+    "query": "Unity Medical College ki 2026-27 annual fees batao",
+    "expected_doc_ids": [
+      "FEE_6_2026-27"
+    ],
+    "language": "Hindi Roman",
+    "answerable": true,
+    "expected_number": 1350000
+  },
+  {
+    "query": "What is the 2026-27 fee at Moonlight Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the NEET cutoff rank for Sunrise Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "How many MBBS seats are available at Unity Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the hostel fee at Green Valley Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the stipend for interns at Riverfront Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the admission deadline for Eastern Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the 2027-28 fee at Horizon Medical College?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "Does Sunrise Medical College provide a fee refund?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the bond amount for Punjab in 2026-27?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  },
+  {
+    "query": "What is the exact counselling schedule for Bihar?",
+    "expected_doc_ids": [],
+    "language": "English",
+    "answerable": false,
+    "expected_number": null
+  }
+]
