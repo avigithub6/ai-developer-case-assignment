@@ -28,13 +28,13 @@ It includes:
 - Candidate eligibility checks
 - Weighted candidate scoring
 - Skill and experience matching
-- Ranking explanations
+- Ranking outputs
 - Fairness checks for gender representation
 - Neutral treatment of career gaps
 
 ## 2. Technology Stack
 
-- Python
+- Python 3.12+
 - FastEmbed
 - Multilingual sentence embeddings
 - BM25
@@ -46,11 +46,13 @@ It includes:
 ## 3. Project Structure
 
 ```text
-AI Developer Case Assignment/
+ai-developer-case-assignment/
 │
 ├── data/
-│   ├── documents.csv
-│   └── evaluation_questions.csv
+│   ├── documents.json
+│   ├── questions.json
+│   ├── resumes.json
+│   └── job_descriptions.json
 │
 ├── reports/
 │   ├── hirrx_rankings.csv
@@ -74,7 +76,10 @@ AI Developer Case Assignment/
 │   └── test_hirrx.py
 │
 ├── main.py
+├── test_answerer.py
+├── test_retriever.py
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -82,14 +87,14 @@ AI Developer Case Assignment/
 
 **Prerequisites:** Python 3.12 or later and an internet connection for the initial embedding-model download.
 
-Clone the repository:
+### Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd "AI Developer Case Assignment"
+git clone https://github.com/avigithub6/ai-developer-case-assignment.git
+cd ai-developer-case-assignment
 ```
 
-Create and activate a virtual environment:
+### Create and activate a virtual environment
 
 **Windows PowerShell**
 
@@ -98,7 +103,7 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+### Install dependencies
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -108,7 +113,7 @@ python -m pip install -r requirements.txt
 
 Run the complete workflow using one command:
 
-```bash
+```powershell
 python main.py
 ```
 
@@ -161,7 +166,7 @@ The Hirrx prototype evaluates candidates against job descriptions using eligibil
 
 Mandatory eligibility requirements are checked separately.
 
-Gender and career-gap duration are not used as ranking-score inputs. Career gaps, including maternity-related gaps in the synthetic dataset, are not automatically penalised.
+Gender and career-gap duration are not used as ranking-score inputs. Career gaps are not automatically penalised.
 
 ### Generated Reports
 
@@ -172,7 +177,7 @@ Gender and career-gap duration are not used as ranking-score inputs. Career gaps
 
 Run the tests independently:
 
-```bash
+```powershell
 python -m pytest -q
 ```
 
