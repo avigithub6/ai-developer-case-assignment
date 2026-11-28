@@ -14,7 +14,7 @@ def load_questions():
         return json.load(file)
 
 
-def extract_citations(answer):
+def extract_citations(answer: str) -> list[str]:
     return re.findall(r"\[([A-Z0-9_-]+)\]", answer)
 
 
@@ -29,6 +29,31 @@ def is_refusal(answer):
     ]
     return any(p in answer.lower() for p in phrases)
 
+def demonstrate_unresolved_numeric_failure():
+    """Demonstrate that numeric presence does not verify field meaning."""
+    document = {
+        "doc_id": "DEMO_FEE_2026",
+        "text": (
+            "Annual tuition fee is Rs 1,00,000. "
+            "Hostel fee is Rs 50,000."
+        ),
+    }
+
+    wrong_answer = (
+        "The annual tuition fee is Rs 50,000 [DEMO_FEE_2026]"
+    )
+
+    guard_result = numeric_guard(wrong_answer, [document])
+
+    print("Example: wrong fee field")
+    print("Expected annual tuition fee: Rs 1,00,000")
+    print("Incorrect answer: Rs 50,000 (this is the hostel fee)")
+    print("Numeric guard accepted the incorrect answer:", guard_result)
+    print(
+        "Why unresolved: the guard checks whether a number exists "
+        "in the cited document, not whether it belongs to the "
+        "requested fee field."
+    )
 
 def evaluate():
     retriever = HybridRetriever()
@@ -117,7 +142,7 @@ def evaluate():
     )
     refusal_accuracy = (
         refusal_correct / len(unanswerable) if unanswerable else 0
-    )
+    )   
 
     print("\n========== RAG EVALUATION RESULTS ==========\n")
     print(f"{'Metric':<25} {'Score':>10} {'Count':>15}")
@@ -146,16 +171,19 @@ def evaluate():
 
     if failures:
         failure = failures[0]
+        print("Evaluation failure:")
         print("Question:", failure["query"])
         print("Expected documents:", failure["expected"])
         print("Retrieved documents:", failure["retrieved"])
         print("Generated answer:", failure["answer"])
         print("Failure reason:", failure["reason"])
     else:
-        print("No failure detected by current evaluation checks.")
+        print("No failure detected in the 40-question evaluation.")
+
+    print("\nKnown limitation demonstration:")
+    demonstrate_unresolved_numeric_failure()
 
     print("\n========================================")
-
 
 if __name__ == "__main__":
     evaluate()

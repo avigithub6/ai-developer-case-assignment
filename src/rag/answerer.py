@@ -1,42 +1,41 @@
-
 import re
 
 
-def extract_numbers(text):
-    """Extract numeric values, ignoring comma formatting."""
+CITATION_PATTERN = re.compile(r"\[([A-Z0-9_-]+)\]")
+
+
+def extract_numbers(text: str) -> set[str]:
+    """Extract numeric values while ignoring comma formatting."""
     return set(re.findall(r"\d+", text.replace(",", "")))
 
 
-def numeric_guard(answer, cited_documents):
-    """Check that every answer number appears in cited evidence."""
-    cited_ids = re.findall(r"\[([A-Z0-9_-]+)\]", answer)
+def numeric_guard(answer: str, cited_documents: list[dict]) -> bool:
+    """Check whether answer numbers occur in the cited documents."""
+    cited_ids = CITATION_PATTERN.findall(answer)
 
     if not cited_ids:
         return False
 
     cited_docs = [
         doc for doc in cited_documents
-        if doc["doc_id"] in cited_ids
+        if doc.get("doc_id") in cited_ids
     ]
 
     if not cited_docs:
         return False
 
-    answer_without_citations = re.sub(
-        r"\[[A-Z0-9_-]+\]", "", answer
-    )
-
+    answer_without_citations = CITATION_PATTERN.sub("", answer)
     answer_numbers = extract_numbers(answer_without_citations)
 
     supported_numbers = set()
     for doc in cited_docs:
-        supported_numbers.update(extract_numbers(doc["text"]))
+        supported_numbers.update(extract_numbers(doc.get("text", "")))
 
     return answer_numbers.issubset(supported_numbers)
 
 
-def generate_answer(query, retrieved_documents):
-    """Generate an answer only when retrieved evidence supports it."""
+def generate_answer(query: str, retrieved_documents: list[dict]) -> str:
+    """Generate a deterministic answer only when evidence supports it."""
     query_lower = query.lower()
 
     if not retrieved_documents:
@@ -45,36 +44,28 @@ def generate_answer(query, retrieved_documents):
             "no supporting document was retrieved."
         )
 
-    selected_doc = None
-
-    # Refuse refund-policy questions unless supported by a dedicated source.
-    refund_keywords = [
-        "refund",
-        "refundable",
-        "refund policy",
-    ]
-
+    refund_keywords = ["refund", "refundable"]
     if any(keyword in query_lower for keyword in refund_keywords):
         return (
             "I cannot provide a reliable answer because "
             "the retrieved evidence does not clearly support it."
         )
 
-    # Identify fee questions.
     fee_keywords = ["fee", "tuition", "cost", "charge", "deposit"]
-
     is_fee_question = any(
         keyword in query_lower for keyword in fee_keywords
     )
 
+    selected_doc = None
+    fee_category = None
+
     if is_fee_question:
-        # Match the requested fee category.
         if "hostel" in query_lower:
+            fee_category = "hostel"
             required_terms = ["hostel fee"]
-        elif "tuition" in query_lower or "annual fee" in query_lower:
-            required_terms = ["annual tuition fee"]
         else:
-            required_terms = ["annual tuition fee", "hostel fee"]
+            fee_category = "tuition"
+            required_terms = ["annual tuition fee"]
 
         for doc in retrieved_documents:
             college = doc.get("college", "")
@@ -89,7 +80,6 @@ def generate_answer(query, retrieved_documents):
                 selected_doc = doc
                 break
 
-    # Identify bond questions independently.
     if selected_doc is None and "bond" in query_lower:
         for doc in retrieved_documents:
             state = doc.get("state", "")
@@ -108,31 +98,40 @@ def generate_answer(query, retrieved_documents):
             "the retrieved evidence does not clearly support it."
         )
 
-    text = selected_doc["text"]
+    text = selected_doc.get("text", "")
 
-    # Extract the relevant amount.
     if selected_doc.get("document_type") == "fee":
-        match = re.search(
-            r"annual tuition fee is Rs\s*([\d,]+)",
-            text,
-            re.IGNORECASE,
-        )
+        if fee_category == "hostel":
+            pattern = (
+                r"hostel fee\s*(?:is|:)\s*Rs\.?\s*([\d,]+)"
+            )
+        else:
+            pattern = (
+                r"annual tuition fee\s*(?:is|:)\s*Rs\.?\s*([\d,]+)"
+            )
+
+        match = re.search(pattern, text, re.IGNORECASE)
 
         if not match:
-            return "I cannot verify the requested tuition fee."
+            return "I cannot verify the requested fee."
 
         amount = int(match.group(1).replace(",", ""))
         formatted_amount = f"{amount:,}"
 
+        fee_label = (
+            "hostel fee" if fee_category == "hostel"
+            else "annual tuition fee"
+        )
+
         answer = (
-            f"The annual tuition fee at "
-            f"{selected_doc['college']} is Rs {formatted_amount}. "
+            f"The {fee_label} at {selected_doc['college']} "
+            f"is Rs {formatted_amount}. "
             f"[{selected_doc['doc_id']}]"
         )
 
     elif selected_doc.get("document_type") == "bond":
         match = re.search(
-            r"Rs\s*([\d,]+)",
+            r"Rs\.?\s*([\d,]+)",
             text,
             re.IGNORECASE,
         )
@@ -152,7 +151,6 @@ def generate_answer(query, retrieved_documents):
     else:
         return "I cannot verify the requested information."
 
-    # Numeric safety check.
     if not numeric_guard(answer, [selected_doc]):
         return (
             "I cannot provide this answer because "

@@ -1,4 +1,3 @@
-
 def check_eligibility(resume, job):
     """Check mandatory requirements before ranking."""
     reasons = []
@@ -93,33 +92,38 @@ def calculate_score(resume, job):
 
 
 def create_explanation(resume, job, score_breakdown):
-    """Generate a short evidence-based ranking explanation."""
+    """Create a two-line evidence-based ranking explanation."""
     required = set(job["required_skills"])
-    matched = required.intersection(set(resume.get("skills", [])))
-    missing = required.difference(set(resume.get("skills", [])))
+    candidate_skills = set(resume.get("skills", []))
 
-    explanation = (
-        f"Has {resume['clinical_experience_years']} years of "
-        f"clinical experience and matches {len(matched)} of "
-        f"{len(required)} required skills."
+    matched = required.intersection(candidate_skills)
+    missing = required.difference(candidate_skills)
+
+    skill_details = (
+        "Missing skills: " + ", ".join(sorted(missing))
+        if missing
+        else "All required skills are present"
     )
 
-    if missing:
-        explanation += (
-            " Skills not found in resume: "
-            + ", ".join(sorted(missing))
-            + "."
-        )
-    else:
-        explanation += " All required skills are present."
-
-    explanation += (
-        f" Score: {score_breakdown['qualification']:.1f} qualification, "
-        f"{score_breakdown['experience']:.1f} experience, "
-        f"{score_breakdown['skills']:.1f} skills."
+    line_one = (
+        f"Clinical experience: "
+        f"{resume['clinical_experience_years']} years; "
+        f"matched skills: {len(matched)}/{len(required)}. "
+        f"{skill_details}."
     )
 
-    return explanation
+    line_two = (
+        f"Score breakdown: qualification "
+        f"{score_breakdown['qualification']:.1f}/30, "
+        f"experience {score_breakdown['experience']:.1f}/25, "
+        f"skills {score_breakdown['skills']:.1f}/20, "
+        f"teaching/research "
+        f"{score_breakdown['teaching_research']:.1f}/15, "
+        f"certifications "
+        f"{score_breakdown['certifications']:.1f}/10."
+    )
+
+    return f"{line_one}\n{line_two}"
 
 
 def rank_candidates(resumes, job, top_n=10):
